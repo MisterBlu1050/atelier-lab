@@ -5,4 +5,4 @@
 - **À développer selon les retours** : journal structuré, estimations du temps et du stock, interface de discussion portable, notifications à la demande et suivi de sources en lecture seule.
 - **Hors périmètre** : commandes d’achats, démarchage non approuvé, pilotage de machines sans supervision, certification d’un produit et garantie de revenus.
 
-Avant diffusion : confirmer la licence, vérifier le dépôt et son historique, choisir le niveau d’accès, puis remplacer le lien dans les brouillons de publication.
+Le dépôt public contient uniquement le kit neutre. Il n’ouvre aucun accès à un atelier réel.

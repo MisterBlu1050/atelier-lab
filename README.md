@@ -44,4 +44,6 @@ Sur une semaine : combien de pistes abandonnées avant de dépenser ? Un client 
 | Savoir ce qui existe et ce qui reste à construire | [Feuille de route](docs/FEUILLE-DE-ROUTE.md) |
 | Télécharger des exemples ou proposer une amélioration | [Contribuer](CONTRIBUTING.md) |
 
-Il n’y a pas de licence de réutilisation déclarée dans cette version de relecture. Le propriétaire du dépôt doit en choisir une avant une diffusion qui invite à copier, modifier ou redistribuer le kit.
+## Licence
+
+Le code et la documentation de ce dépôt sont publiés sous [licence MIT](LICENSE).
