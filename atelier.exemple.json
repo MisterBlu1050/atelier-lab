@@ -1,0 +1,9 @@
+{
+  "atelier": "Atelier de démonstration",
+  "devise": "EUR",
+  "caisse_initiale_centimes": 20000,
+  "heures_disponibles_par_semaine": 6,
+  "outils": ["imprimante 3D de bureau", "logiciel de modélisation"],
+  "stock": ["matière de démonstration : référence et quantité à vérifier"],
+  "limites": ["aucune dépense réelle", "aucune action externe", "réassort compatible uniquement"]
+}

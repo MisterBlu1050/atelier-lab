@@ -1,0 +1,8 @@
+{
+  "nom": "Gabarit à inserts pour un bras robotisé",
+  "lignes": [
+    {"libelle": "Croquis et recherche de besoin", "type": "cout", "centimes": 0},
+    {"libelle": "Prototype après signal client : enveloppe maximale", "type": "cout", "centimes": 2000},
+    {"libelle": "Prix à tester, aucun client validé", "type": "vente_esperee", "centimes": 5900}
+  ]
+}
